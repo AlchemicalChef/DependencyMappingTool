@@ -41,6 +41,8 @@ pub fn run() {
             commands::relationships::delete_relationship,
             commands::relationships::delete_relationships_for_service,
             commands::validation::validate_environment,
+            commands::import::validate_import,
+            commands::import::bulk_import,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

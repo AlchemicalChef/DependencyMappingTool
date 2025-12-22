@@ -1,0 +1,1768 @@
+{
+  "version": "1.0",
+  "description": "Global Internet Infrastructure - Physical to Application Layer Dependencies",
+  "services": [
+    {
+      "id": "lumen-tier1",
+      "name": "Lumen (CenturyLink)",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Tier 1 ISP - Global backbone network, AS3356. One of the largest internet backbones worldwide.",
+      "owner": "Lumen Technologies",
+      "team": "Network Operations",
+      "tags": ["tier1-isp", "backbone", "physical-infrastructure", "telecom"],
+      "metadata": {
+        "asn": "AS3356",
+        "headquarters": "Monroe, Louisiana, USA",
+        "type": "Tier 1 ISP",
+        "peering": "Settlement-free peering with all Tier 1 networks"
+      }
+    },
+    {
+      "id": "cogent-tier1",
+      "name": "Cogent Communications",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Tier 1 ISP - Global backbone specializing in high-bandwidth transit. AS174.",
+      "owner": "Cogent Communications",
+      "team": "Network Operations",
+      "tags": ["tier1-isp", "backbone", "physical-infrastructure", "telecom"],
+      "metadata": {
+        "asn": "AS174",
+        "headquarters": "Washington, D.C., USA",
+        "type": "Tier 1 ISP"
+      }
+    },
+    {
+      "id": "ntt-tier1",
+      "name": "NTT Communications",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Tier 1 ISP - Global IP backbone, strong presence in Asia-Pacific. AS2914.",
+      "owner": "NTT Corporation",
+      "team": "Global Network Operations",
+      "tags": ["tier1-isp", "backbone", "physical-infrastructure", "telecom", "apac"],
+      "metadata": {
+        "asn": "AS2914",
+        "headquarters": "Tokyo, Japan",
+        "type": "Tier 1 ISP"
+      }
+    },
+    {
+      "id": "telia-tier1",
+      "name": "Telia Carrier",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Tier 1 ISP - Major European backbone, AS1299. Strong Nordic presence.",
+      "owner": "Telia Company",
+      "team": "Carrier Operations",
+      "tags": ["tier1-isp", "backbone", "physical-infrastructure", "telecom", "europe"],
+      "metadata": {
+        "asn": "AS1299",
+        "headquarters": "Stockholm, Sweden",
+        "type": "Tier 1 ISP"
+      }
+    },
+    {
+      "id": "gtt-tier1",
+      "name": "GTT Communications",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Tier 1 ISP - Global backbone network, AS3257. Enterprise-focused.",
+      "owner": "GTT Communications",
+      "team": "Network Operations",
+      "tags": ["tier1-isp", "backbone", "physical-infrastructure", "telecom"],
+      "metadata": {
+        "asn": "AS3257",
+        "headquarters": "McLean, Virginia, USA",
+        "type": "Tier 1 ISP"
+      }
+    },
+    {
+      "id": "zayo-tier1",
+      "name": "Zayo Group",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Tier 1 ISP - Major fiber infrastructure provider, AS6461. Extensive dark fiber network.",
+      "owner": "Zayo Group Holdings",
+      "team": "Network Infrastructure",
+      "tags": ["tier1-isp", "backbone", "physical-infrastructure", "fiber", "telecom"],
+      "metadata": {
+        "asn": "AS6461",
+        "headquarters": "Boulder, Colorado, USA",
+        "type": "Tier 1 ISP",
+        "fiberMiles": "141,000+"
+      }
+    },
+    {
+      "id": "equinix-dc",
+      "name": "Equinix Data Centers",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Global colocation and interconnection provider. 240+ data centers across 70+ metros.",
+      "owner": "Equinix Inc.",
+      "team": "Global Operations",
+      "tags": ["datacenter", "colocation", "physical-infrastructure", "interconnection"],
+      "metadata": {
+        "headquarters": "Redwood City, California, USA",
+        "type": "Colocation Provider",
+        "datacenters": "240+",
+        "metros": "70+"
+      }
+    },
+    {
+      "id": "digital-realty-dc",
+      "name": "Digital Realty Data Centers",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Global data center provider. Major presence in North America, Europe, and APAC.",
+      "owner": "Digital Realty Trust",
+      "team": "Global Operations",
+      "tags": ["datacenter", "colocation", "physical-infrastructure"],
+      "metadata": {
+        "headquarters": "Austin, Texas, USA",
+        "type": "Colocation Provider",
+        "datacenters": "300+"
+      }
+    },
+    {
+      "id": "coresite-dc",
+      "name": "CoreSite Data Centers",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "US-focused colocation provider with high-density facilities.",
+      "owner": "American Tower Corporation",
+      "team": "Data Center Operations",
+      "tags": ["datacenter", "colocation", "physical-infrastructure", "usa"],
+      "metadata": {
+        "headquarters": "Denver, Colorado, USA",
+        "type": "Colocation Provider"
+      }
+    },
+    {
+      "id": "cyrusone-dc",
+      "name": "CyrusOne Data Centers",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Enterprise data center provider with hyperscale capabilities.",
+      "owner": "KKR & Global Infrastructure Partners",
+      "team": "Operations",
+      "tags": ["datacenter", "colocation", "physical-infrastructure", "enterprise"],
+      "metadata": {
+        "headquarters": "Dallas, Texas, USA",
+        "type": "Colocation Provider"
+      }
+    },
+    {
+      "id": "aws-cloud",
+      "name": "Amazon Web Services (AWS)",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Leading cloud platform. 30+ regions, 96+ availability zones worldwide.",
+      "owner": "Amazon.com Inc.",
+      "team": "AWS Infrastructure",
+      "tags": ["cloud-provider", "iaas", "paas", "hyperscaler"],
+      "metadata": {
+        "headquarters": "Seattle, Washington, USA",
+        "type": "Cloud Provider",
+        "regions": "30+",
+        "availabilityZones": "96+",
+        "marketShare": "32%"
+      }
+    },
+    {
+      "id": "azure-cloud",
+      "name": "Microsoft Azure",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Enterprise cloud platform. 60+ regions, strong hybrid cloud capabilities.",
+      "owner": "Microsoft Corporation",
+      "team": "Azure Infrastructure",
+      "tags": ["cloud-provider", "iaas", "paas", "hyperscaler", "enterprise"],
+      "metadata": {
+        "headquarters": "Redmond, Washington, USA",
+        "type": "Cloud Provider",
+        "regions": "60+",
+        "marketShare": "22%"
+      }
+    },
+    {
+      "id": "gcp-cloud",
+      "name": "Google Cloud Platform (GCP)",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Google's cloud platform. Strong in data analytics, ML/AI, and Kubernetes.",
+      "owner": "Alphabet Inc.",
+      "team": "Google Cloud Infrastructure",
+      "tags": ["cloud-provider", "iaas", "paas", "hyperscaler", "ml-ai"],
+      "metadata": {
+        "headquarters": "Mountain View, California, USA",
+        "type": "Cloud Provider",
+        "regions": "37+",
+        "marketShare": "10%"
+      }
+    },
+    {
+      "id": "oracle-cloud",
+      "name": "Oracle Cloud Infrastructure (OCI)",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Enterprise cloud with strong database offerings. Growing hyperscaler.",
+      "owner": "Oracle Corporation",
+      "team": "OCI Infrastructure",
+      "tags": ["cloud-provider", "iaas", "paas", "enterprise", "database"],
+      "metadata": {
+        "headquarters": "Austin, Texas, USA",
+        "type": "Cloud Provider"
+      }
+    },
+    {
+      "id": "ibm-cloud",
+      "name": "IBM Cloud",
+      "serviceType": "external",
+      "status": "healthy",
+      "description": "Enterprise hybrid cloud platform. Strong in regulated industries.",
+      "owner": "IBM Corporation",
+      "team": "IBM Cloud Infrastructure",
+      "tags": ["cloud-provider", "iaas", "paas", "enterprise", "hybrid-cloud"],
+      "metadata": {
+        "headquarters": "Armonk, New York, USA",
+        "type": "Cloud Provider"
+      }
+    },
+    {
+      "id": "cloudflare-cdn",
+      "name": "Cloudflare",
+      "serviceType": "gateway",
+      "status": "healthy",
+      "description": "Global CDN, DDoS protection, and edge computing platform. 300+ PoPs worldwide.",
+      "owner": "Cloudflare Inc.",
+      "team": "Network Operations",
+      "tags": ["cdn", "ddos-protection", "edge", "security", "dns"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "CDN / Edge Platform",
+        "pops": "300+",
+        "asn": "AS13335"
+      }
+    },
+    {
+      "id": "akamai-cdn",
+      "name": "Akamai Technologies",
+      "serviceType": "gateway",
+      "status": "healthy",
+      "description": "Largest CDN by market share. Enterprise-focused content delivery and security.",
+      "owner": "Akamai Technologies Inc.",
+      "team": "Network Operations",
+      "tags": ["cdn", "ddos-protection", "enterprise", "security", "media"],
+      "metadata": {
+        "headquarters": "Cambridge, Massachusetts, USA",
+        "type": "CDN",
+        "servers": "365,000+",
+        "countries": "135+"
+      }
+    },
+    {
+      "id": "fastly-cdn",
+      "name": "Fastly",
+      "serviceType": "gateway",
+      "status": "healthy",
+      "description": "Edge cloud platform with real-time CDN. Developer-focused.",
+      "owner": "Fastly Inc.",
+      "team": "Network Operations",
+      "tags": ["cdn", "edge", "developer-tools", "real-time"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "CDN / Edge Platform"
+      }
+    },
+    {
+      "id": "cloudfront-cdn",
+      "name": "Amazon CloudFront",
+      "serviceType": "gateway",
+      "status": "healthy",
+      "description": "AWS's global CDN service. Integrated with AWS ecosystem.",
+      "owner": "Amazon.com Inc.",
+      "team": "AWS CDN",
+      "tags": ["cdn", "aws", "edge"],
+      "metadata": {
+        "headquarters": "Seattle, Washington, USA",
+        "type": "CDN",
+        "pops": "450+"
+      }
+    },
+    {
+      "id": "azure-cdn",
+      "name": "Azure CDN",
+      "serviceType": "gateway",
+      "status": "healthy",
+      "description": "Microsoft's CDN service with multiple provider options (Akamai, Verizon).",
+      "owner": "Microsoft Corporation",
+      "team": "Azure Networking",
+      "tags": ["cdn", "azure", "edge"],
+      "metadata": {
+        "headquarters": "Redmond, Washington, USA",
+        "type": "CDN"
+      }
+    },
+    {
+      "id": "netflix-streaming",
+      "name": "Netflix",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Global streaming service. Largest consumer of internet bandwidth.",
+      "owner": "Netflix Inc.",
+      "team": "Engineering",
+      "tags": ["streaming", "media", "consumer", "saas"],
+      "metadata": {
+        "headquarters": "Los Gatos, California, USA",
+        "type": "Streaming Service",
+        "subscribers": "230M+",
+        "internetTraffic": "~15% of global downstream"
+      }
+    },
+    {
+      "id": "netflix-openconnect",
+      "name": "Netflix Open Connect",
+      "serviceType": "cache",
+      "status": "healthy",
+      "description": "Netflix's proprietary CDN with ISP-embedded caching appliances.",
+      "owner": "Netflix Inc.",
+      "team": "Open Connect",
+      "tags": ["cdn", "caching", "streaming", "isp-embedded"],
+      "metadata": {
+        "type": "Embedded CDN",
+        "description": "Free caching appliances deployed at ISPs"
+      }
+    },
+    {
+      "id": "google-search",
+      "name": "Google Search",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "World's largest search engine. Handles 8.5B+ searches per day.",
+      "owner": "Alphabet Inc.",
+      "team": "Search",
+      "tags": ["search", "consumer", "advertising"],
+      "metadata": {
+        "headquarters": "Mountain View, California, USA",
+        "type": "Search Engine",
+        "marketShare": "92%"
+      }
+    },
+    {
+      "id": "youtube-streaming",
+      "name": "YouTube",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Largest video sharing platform. Second largest search engine.",
+      "owner": "Alphabet Inc.",
+      "team": "YouTube Engineering",
+      "tags": ["streaming", "video", "consumer", "advertising", "ugc"],
+      "metadata": {
+        "headquarters": "San Bruno, California, USA",
+        "type": "Video Platform",
+        "users": "2B+ monthly"
+      }
+    },
+    {
+      "id": "meta-facebook",
+      "name": "Facebook/Meta Platform",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Social networking platform. 3B+ monthly active users.",
+      "owner": "Meta Platforms Inc.",
+      "team": "Meta Infrastructure",
+      "tags": ["social-media", "consumer", "advertising"],
+      "metadata": {
+        "headquarters": "Menlo Park, California, USA",
+        "type": "Social Network",
+        "users": "3B+ monthly"
+      }
+    },
+    {
+      "id": "meta-instagram",
+      "name": "Instagram",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Photo and video sharing social network. 2B+ monthly active users.",
+      "owner": "Meta Platforms Inc.",
+      "team": "Instagram Engineering",
+      "tags": ["social-media", "consumer", "advertising", "media"],
+      "metadata": {
+        "headquarters": "Menlo Park, California, USA",
+        "type": "Social Network"
+      }
+    },
+    {
+      "id": "meta-whatsapp",
+      "name": "WhatsApp",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Global messaging platform with end-to-end encryption. 2B+ users.",
+      "owner": "Meta Platforms Inc.",
+      "team": "WhatsApp Engineering",
+      "tags": ["messaging", "consumer", "encrypted"],
+      "metadata": {
+        "headquarters": "Menlo Park, California, USA",
+        "type": "Messaging Platform"
+      }
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Enterprise productivity suite. Office apps, Teams, Exchange Online.",
+      "owner": "Microsoft Corporation",
+      "team": "M365 Engineering",
+      "tags": ["saas", "enterprise", "productivity", "collaboration"],
+      "metadata": {
+        "headquarters": "Redmond, Washington, USA",
+        "type": "SaaS - Productivity",
+        "subscribers": "400M+"
+      }
+    },
+    {
+      "id": "microsoft-teams",
+      "name": "Microsoft Teams",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Enterprise collaboration and video conferencing platform.",
+      "owner": "Microsoft Corporation",
+      "team": "Teams Engineering",
+      "tags": ["saas", "enterprise", "collaboration", "video-conferencing"],
+      "metadata": {
+        "headquarters": "Redmond, Washington, USA",
+        "type": "Collaboration Platform",
+        "users": "300M+ monthly"
+      }
+    },
+    {
+      "id": "salesforce-crm",
+      "name": "Salesforce CRM",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "World's largest CRM platform. Enterprise SaaS leader.",
+      "owner": "Salesforce Inc.",
+      "team": "Core Platform",
+      "tags": ["saas", "enterprise", "crm", "b2b"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "SaaS - CRM",
+        "marketShare": "23%"
+      }
+    },
+    {
+      "id": "slack-messaging",
+      "name": "Slack",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Enterprise messaging and collaboration platform.",
+      "owner": "Salesforce Inc.",
+      "team": "Slack Engineering",
+      "tags": ["saas", "enterprise", "messaging", "collaboration"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "Enterprise Messaging"
+      }
+    },
+    {
+      "id": "zoom-video",
+      "name": "Zoom Video Communications",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Video conferencing platform. Enterprise and consumer.",
+      "owner": "Zoom Video Communications Inc.",
+      "team": "Engineering",
+      "tags": ["saas", "video-conferencing", "collaboration"],
+      "metadata": {
+        "headquarters": "San Jose, California, USA",
+        "type": "Video Conferencing",
+        "users": "300M+ daily participants"
+      }
+    },
+    {
+      "id": "shopify-ecommerce",
+      "name": "Shopify",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "E-commerce platform powering 2M+ online stores worldwide.",
+      "owner": "Shopify Inc.",
+      "team": "Core Platform",
+      "tags": ["saas", "ecommerce", "b2b", "retail"],
+      "metadata": {
+        "headquarters": "Ottawa, Ontario, Canada",
+        "type": "E-commerce Platform",
+        "merchants": "2M+"
+      }
+    },
+    {
+      "id": "stripe-payments",
+      "name": "Stripe",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "Payment processing infrastructure. Powers millions of businesses.",
+      "owner": "Stripe Inc.",
+      "team": "Infrastructure",
+      "tags": ["fintech", "payments", "api", "b2b"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "Payment Infrastructure",
+        "transactionVolume": "$1T+ annually"
+      }
+    },
+    {
+      "id": "twilio-comms",
+      "name": "Twilio",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "Cloud communications platform. SMS, Voice, Video APIs.",
+      "owner": "Twilio Inc.",
+      "team": "Platform Engineering",
+      "tags": ["cpaas", "communications", "api", "sms", "voice"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "CPaaS"
+      }
+    },
+    {
+      "id": "datadog-monitoring",
+      "name": "Datadog",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "Cloud monitoring and observability platform.",
+      "owner": "Datadog Inc.",
+      "team": "Platform",
+      "tags": ["saas", "monitoring", "observability", "devops"],
+      "metadata": {
+        "headquarters": "New York, New York, USA",
+        "type": "Observability Platform"
+      }
+    },
+    {
+      "id": "snowflake-data",
+      "name": "Snowflake",
+      "serviceType": "database",
+      "status": "healthy",
+      "description": "Cloud data warehouse platform. Multi-cloud architecture.",
+      "owner": "Snowflake Inc.",
+      "team": "Core Platform",
+      "tags": ["saas", "data-warehouse", "analytics", "multi-cloud"],
+      "metadata": {
+        "headquarters": "Bozeman, Montana, USA",
+        "type": "Cloud Data Platform"
+      }
+    },
+    {
+      "id": "mongodb-atlas",
+      "name": "MongoDB Atlas",
+      "serviceType": "database",
+      "status": "healthy",
+      "description": "Managed MongoDB database service. Multi-cloud deployment.",
+      "owner": "MongoDB Inc.",
+      "team": "Atlas Engineering",
+      "tags": ["dbaas", "nosql", "database", "multi-cloud"],
+      "metadata": {
+        "headquarters": "New York, New York, USA",
+        "type": "DBaaS"
+      }
+    },
+    {
+      "id": "github-devtools",
+      "name": "GitHub",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "World's largest code hosting platform. 100M+ developers.",
+      "owner": "Microsoft Corporation",
+      "team": "GitHub Engineering",
+      "tags": ["devtools", "git", "collaboration", "cicd"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "Developer Platform",
+        "developers": "100M+"
+      }
+    },
+    {
+      "id": "okta-identity",
+      "name": "Okta",
+      "serviceType": "identity-provider",
+      "status": "healthy",
+      "description": "Enterprise identity and access management platform.",
+      "owner": "Okta Inc.",
+      "team": "Platform Engineering",
+      "tags": ["identity", "iam", "security", "enterprise", "sso"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "Identity Platform"
+      }
+    },
+    {
+      "id": "auth0-identity",
+      "name": "Auth0",
+      "serviceType": "identity-provider",
+      "status": "healthy",
+      "description": "Developer-focused identity platform. Part of Okta.",
+      "owner": "Okta Inc.",
+      "team": "Auth0 Engineering",
+      "tags": ["identity", "iam", "developer-tools", "api"],
+      "metadata": {
+        "headquarters": "Bellevue, Washington, USA",
+        "type": "Identity Platform"
+      }
+    },
+    {
+      "id": "crowdstrike-security",
+      "name": "CrowdStrike Falcon",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "Cloud-native endpoint security platform.",
+      "owner": "CrowdStrike Holdings",
+      "team": "Falcon Platform",
+      "tags": ["security", "endpoint", "edr", "enterprise"],
+      "metadata": {
+        "headquarters": "Austin, Texas, USA",
+        "type": "Security Platform"
+      }
+    },
+    {
+      "id": "paloalto-security",
+      "name": "Palo Alto Networks",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "Enterprise cybersecurity platform. Firewalls and cloud security.",
+      "owner": "Palo Alto Networks Inc.",
+      "team": "Platform Engineering",
+      "tags": ["security", "firewall", "enterprise", "network-security"],
+      "metadata": {
+        "headquarters": "Santa Clara, California, USA",
+        "type": "Cybersecurity Platform"
+      }
+    },
+    {
+      "id": "vercel-platform",
+      "name": "Vercel",
+      "serviceType": "gateway",
+      "status": "healthy",
+      "description": "Frontend deployment platform. Creators of Next.js.",
+      "owner": "Vercel Inc.",
+      "team": "Platform",
+      "tags": ["paas", "frontend", "jamstack", "edge", "developer-tools"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "Frontend Platform"
+      }
+    },
+    {
+      "id": "netlify-platform",
+      "name": "Netlify",
+      "serviceType": "gateway",
+      "status": "healthy",
+      "description": "Web development platform for frontend teams.",
+      "owner": "Netlify Inc.",
+      "team": "Platform",
+      "tags": ["paas", "frontend", "jamstack", "developer-tools"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "Frontend Platform"
+      }
+    },
+    {
+      "id": "docker-containers",
+      "name": "Docker Hub",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "Container image registry. Central to container ecosystem.",
+      "owner": "Docker Inc.",
+      "team": "Hub Engineering",
+      "tags": ["containers", "registry", "devops", "developer-tools"],
+      "metadata": {
+        "headquarters": "Palo Alto, California, USA",
+        "type": "Container Registry"
+      }
+    },
+    {
+      "id": "hashicorp-infra",
+      "name": "HashiCorp Cloud Platform",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "Infrastructure automation tools. Terraform, Vault, Consul.",
+      "owner": "HashiCorp Inc.",
+      "team": "Cloud Platform",
+      "tags": ["devops", "iac", "infrastructure", "multi-cloud"],
+      "metadata": {
+        "headquarters": "San Francisco, California, USA",
+        "type": "Infrastructure Automation"
+      }
+    },
+    {
+      "id": "elastic-search",
+      "name": "Elastic Cloud",
+      "serviceType": "database",
+      "status": "healthy",
+      "description": "Managed Elasticsearch service. Search and observability.",
+      "owner": "Elastic N.V.",
+      "team": "Cloud Engineering",
+      "tags": ["search", "observability", "logging", "saas"],
+      "metadata": {
+        "headquarters": "Amsterdam, Netherlands",
+        "type": "Search Platform"
+      }
+    },
+    {
+      "id": "redis-enterprise",
+      "name": "Redis Enterprise Cloud",
+      "serviceType": "cache",
+      "status": "healthy",
+      "description": "Managed Redis service. In-memory data platform.",
+      "owner": "Redis Inc.",
+      "team": "Cloud Engineering",
+      "tags": ["cache", "database", "in-memory", "real-time"],
+      "metadata": {
+        "headquarters": "Mountain View, California, USA",
+        "type": "In-Memory Database"
+      }
+    },
+    {
+      "id": "confluent-kafka",
+      "name": "Confluent Cloud",
+      "serviceType": "queue",
+      "status": "healthy",
+      "description": "Managed Apache Kafka service. Event streaming platform.",
+      "owner": "Confluent Inc.",
+      "team": "Cloud Engineering",
+      "tags": ["streaming", "kafka", "events", "real-time"],
+      "metadata": {
+        "headquarters": "Mountain View, California, USA",
+        "type": "Event Streaming Platform"
+      }
+    },
+    {
+      "id": "apple-icloud",
+      "name": "Apple iCloud",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Apple's cloud services. Storage, sync, and app services.",
+      "owner": "Apple Inc.",
+      "team": "iCloud Engineering",
+      "tags": ["consumer", "storage", "sync", "mobile"],
+      "metadata": {
+        "headquarters": "Cupertino, California, USA",
+        "type": "Consumer Cloud"
+      }
+    },
+    {
+      "id": "spotify-streaming",
+      "name": "Spotify",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Audio streaming platform. Music and podcasts.",
+      "owner": "Spotify Technology S.A.",
+      "team": "Engineering",
+      "tags": ["streaming", "audio", "consumer", "media"],
+      "metadata": {
+        "headquarters": "Stockholm, Sweden",
+        "type": "Audio Streaming",
+        "users": "500M+"
+      }
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Disney's streaming platform. Disney, Marvel, Star Wars content.",
+      "owner": "The Walt Disney Company",
+      "team": "Disney Streaming",
+      "tags": ["streaming", "media", "consumer", "entertainment"],
+      "metadata": {
+        "headquarters": "Burbank, California, USA",
+        "type": "Streaming Service"
+      }
+    },
+    {
+      "id": "adobe-creative-cloud",
+      "name": "Adobe Creative Cloud",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Creative software suite. Photoshop, Premiere, etc.",
+      "owner": "Adobe Inc.",
+      "team": "Creative Cloud",
+      "tags": ["saas", "creative", "enterprise", "productivity"],
+      "metadata": {
+        "headquarters": "San Jose, California, USA",
+        "type": "Creative Suite"
+      }
+    },
+    {
+      "id": "atlassian-jira",
+      "name": "Atlassian (Jira/Confluence)",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Project management and collaboration tools.",
+      "owner": "Atlassian Corporation",
+      "team": "Cloud Platform",
+      "tags": ["saas", "project-management", "collaboration", "enterprise"],
+      "metadata": {
+        "headquarters": "Sydney, Australia",
+        "type": "Project Management"
+      }
+    },
+    {
+      "id": "workday-hcm",
+      "name": "Workday",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Enterprise HCM and financial management platform.",
+      "owner": "Workday Inc.",
+      "team": "Platform",
+      "tags": ["saas", "enterprise", "hr", "finance"],
+      "metadata": {
+        "headquarters": "Pleasanton, California, USA",
+        "type": "Enterprise SaaS"
+      }
+    },
+    {
+      "id": "servicenow-itsm",
+      "name": "ServiceNow",
+      "serviceType": "frontend",
+      "status": "healthy",
+      "description": "Enterprise workflow and IT service management platform.",
+      "owner": "ServiceNow Inc.",
+      "team": "Platform",
+      "tags": ["saas", "enterprise", "itsm", "workflow"],
+      "metadata": {
+        "headquarters": "Santa Clara, California, USA",
+        "type": "Enterprise Workflow"
+      }
+    },
+    {
+      "id": "aws-s3",
+      "name": "Amazon S3",
+      "serviceType": "database",
+      "status": "healthy",
+      "description": "AWS object storage service. Industry standard for cloud storage.",
+      "owner": "Amazon.com Inc.",
+      "team": "AWS Storage",
+      "tags": ["storage", "object-storage", "aws", "infrastructure"],
+      "metadata": {
+        "type": "Object Storage"
+      }
+    },
+    {
+      "id": "aws-ec2",
+      "name": "Amazon EC2",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "AWS compute service. Virtual servers in the cloud.",
+      "owner": "Amazon.com Inc.",
+      "team": "AWS Compute",
+      "tags": ["compute", "iaas", "aws", "infrastructure"],
+      "metadata": {
+        "type": "Compute Service"
+      }
+    },
+    {
+      "id": "aws-lambda",
+      "name": "AWS Lambda",
+      "serviceType": "backend",
+      "status": "healthy",
+      "description": "AWS serverless compute. Event-driven execution.",
+      "owner": "Amazon.com Inc.",
+      "team": "AWS Serverless",
+      "tags": ["serverless", "faas", "aws", "infrastructure"],
+      "metadata": {
+        "type": "Serverless Compute"
+      }
+    },
+    {
+      "id": "azure-blob",
+      "name": "Azure Blob Storage",
+      "serviceType": "database",
+      "status": "healthy",
+      "description": "Microsoft's object storage service.",
+      "owner": "Microsoft Corporation",
+      "team": "Azure Storage",
+      "tags": ["storage", "object-storage", "azure", "infrastructure"],
+      "metadata": {
+        "type": "Object Storage"
+      }
+    },
+    {
+      "id": "gcp-gcs",
+      "name": "Google Cloud Storage",
+      "serviceType": "database",
+      "status": "healthy",
+      "description": "Google's object storage service.",
+      "owner": "Alphabet Inc.",
+      "team": "Google Cloud Storage",
+      "tags": ["storage", "object-storage", "gcp", "infrastructure"],
+      "metadata": {
+        "type": "Object Storage"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-equinix-lumen",
+      "source": "equinix-dc",
+      "target": "lumen-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Lumen has major PoPs in Equinix facilities for peering and transit"
+    },
+    {
+      "id": "rel-equinix-cogent",
+      "source": "equinix-dc",
+      "target": "cogent-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Cogent peers at Equinix Internet Exchanges"
+    },
+    {
+      "id": "rel-equinix-ntt",
+      "source": "equinix-dc",
+      "target": "ntt-tier1",
+      "relationshipType": "communicates_with",
+      "description": "NTT maintains PoPs at Equinix for global connectivity"
+    },
+    {
+      "id": "rel-equinix-telia",
+      "source": "equinix-dc",
+      "target": "telia-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Telia peers at Equinix European and US facilities"
+    },
+    {
+      "id": "rel-equinix-gtt",
+      "source": "equinix-dc",
+      "target": "gtt-tier1",
+      "relationshipType": "communicates_with",
+      "description": "GTT provides transit from Equinix data centers"
+    },
+    {
+      "id": "rel-equinix-zayo",
+      "source": "equinix-dc",
+      "target": "zayo-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Zayo fiber terminates at Equinix facilities"
+    },
+    {
+      "id": "rel-digital-lumen",
+      "source": "digital-realty-dc",
+      "target": "lumen-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Lumen provides transit and peering at Digital Realty"
+    },
+    {
+      "id": "rel-digital-cogent",
+      "source": "digital-realty-dc",
+      "target": "cogent-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Cogent has PoPs in Digital Realty data centers"
+    },
+    {
+      "id": "rel-coresite-zayo",
+      "source": "coresite-dc",
+      "target": "zayo-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Zayo fiber connects to CoreSite facilities"
+    },
+    {
+      "id": "rel-aws-equinix",
+      "source": "aws-cloud",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "AWS Direct Connect locations at Equinix data centers"
+    },
+    {
+      "id": "rel-aws-digital",
+      "source": "aws-cloud",
+      "target": "digital-realty-dc",
+      "relationshipType": "depends_on",
+      "description": "AWS has infrastructure in Digital Realty facilities"
+    },
+    {
+      "id": "rel-aws-lumen",
+      "source": "aws-cloud",
+      "target": "lumen-tier1",
+      "relationshipType": "depends_on",
+      "description": "AWS purchases transit from Lumen for backbone connectivity"
+    },
+    {
+      "id": "rel-aws-cogent",
+      "source": "aws-cloud",
+      "target": "cogent-tier1",
+      "relationshipType": "depends_on",
+      "description": "AWS peers with Cogent for internet transit"
+    },
+    {
+      "id": "rel-azure-equinix",
+      "source": "azure-cloud",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Azure ExpressRoute available at Equinix facilities"
+    },
+    {
+      "id": "rel-azure-digital",
+      "source": "azure-cloud",
+      "target": "digital-realty-dc",
+      "relationshipType": "depends_on",
+      "description": "Microsoft has infrastructure in Digital Realty"
+    },
+    {
+      "id": "rel-azure-lumen",
+      "source": "azure-cloud",
+      "target": "lumen-tier1",
+      "relationshipType": "depends_on",
+      "description": "Azure uses Lumen for backbone connectivity"
+    },
+    {
+      "id": "rel-gcp-equinix",
+      "source": "gcp-cloud",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Google Cloud Interconnect at Equinix locations"
+    },
+    {
+      "id": "rel-gcp-digital",
+      "source": "gcp-cloud",
+      "target": "digital-realty-dc",
+      "relationshipType": "depends_on",
+      "description": "Google has edge PoPs in Digital Realty"
+    },
+    {
+      "id": "rel-oracle-equinix",
+      "source": "oracle-cloud",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Oracle FastConnect at Equinix"
+    },
+    {
+      "id": "rel-ibm-equinix",
+      "source": "ibm-cloud",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "IBM Cloud Direct Link at Equinix"
+    },
+    {
+      "id": "rel-cloudflare-equinix",
+      "source": "cloudflare-cdn",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Cloudflare PoPs colocated at Equinix Internet Exchanges"
+    },
+    {
+      "id": "rel-cloudflare-lumen",
+      "source": "cloudflare-cdn",
+      "target": "lumen-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Cloudflare peers with Lumen for upstream connectivity"
+    },
+    {
+      "id": "rel-cloudflare-cogent",
+      "source": "cloudflare-cdn",
+      "target": "cogent-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Cloudflare purchases transit from Cogent"
+    },
+    {
+      "id": "rel-cloudflare-ntt",
+      "source": "cloudflare-cdn",
+      "target": "ntt-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Cloudflare peers with NTT in Asia-Pacific"
+    },
+    {
+      "id": "rel-akamai-equinix",
+      "source": "akamai-cdn",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Akamai edge servers deployed in Equinix"
+    },
+    {
+      "id": "rel-akamai-digital",
+      "source": "akamai-cdn",
+      "target": "digital-realty-dc",
+      "relationshipType": "depends_on",
+      "description": "Akamai has infrastructure in Digital Realty"
+    },
+    {
+      "id": "rel-akamai-lumen",
+      "source": "akamai-cdn",
+      "target": "lumen-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Akamai peers with Lumen globally"
+    },
+    {
+      "id": "rel-fastly-equinix",
+      "source": "fastly-cdn",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Fastly PoPs at Equinix facilities"
+    },
+    {
+      "id": "rel-cloudfront-aws",
+      "source": "cloudfront-cdn",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "CloudFront is built on AWS infrastructure"
+    },
+    {
+      "id": "rel-azurecdn-azure",
+      "source": "azure-cdn",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Azure CDN runs on Azure infrastructure"
+    },
+    {
+      "id": "rel-netflix-aws",
+      "source": "netflix-streaming",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Netflix runs its control plane and microservices on AWS"
+    },
+    {
+      "id": "rel-netflix-openconnect",
+      "source": "netflix-streaming",
+      "target": "netflix-openconnect",
+      "relationshipType": "depends_on",
+      "description": "Netflix uses Open Connect for content delivery"
+    },
+    {
+      "id": "rel-openconnect-equinix",
+      "source": "netflix-openconnect",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Open Connect appliances deployed at Equinix IXPs"
+    },
+    {
+      "id": "rel-google-gcp",
+      "source": "google-search",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Google Search runs on Google's infrastructure (GCP foundation)"
+    },
+    {
+      "id": "rel-youtube-gcp",
+      "source": "youtube-streaming",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "YouTube runs on Google's infrastructure"
+    },
+    {
+      "id": "rel-youtube-cloudflare",
+      "source": "youtube-streaming",
+      "target": "cloudflare-cdn",
+      "relationshipType": "communicates_with",
+      "description": "Some YouTube traffic traverses Cloudflare's network"
+    },
+    {
+      "id": "rel-meta-equinix",
+      "source": "meta-facebook",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Meta operates infrastructure and peers at Equinix"
+    },
+    {
+      "id": "rel-meta-lumen",
+      "source": "meta-facebook",
+      "target": "lumen-tier1",
+      "relationshipType": "communicates_with",
+      "description": "Meta peers with Lumen for backbone connectivity"
+    },
+    {
+      "id": "rel-instagram-meta",
+      "source": "meta-instagram",
+      "target": "meta-facebook",
+      "relationshipType": "depends_on",
+      "description": "Instagram shares Meta's infrastructure"
+    },
+    {
+      "id": "rel-whatsapp-meta",
+      "source": "meta-whatsapp",
+      "target": "meta-facebook",
+      "relationshipType": "depends_on",
+      "description": "WhatsApp runs on Meta's infrastructure"
+    },
+    {
+      "id": "rel-m365-azure",
+      "source": "microsoft-365",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Microsoft 365 runs on Azure infrastructure"
+    },
+    {
+      "id": "rel-m365-akamai",
+      "source": "microsoft-365",
+      "target": "akamai-cdn",
+      "relationshipType": "depends_on",
+      "description": "Microsoft uses Akamai for some M365 content delivery"
+    },
+    {
+      "id": "rel-teams-azure",
+      "source": "microsoft-teams",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Teams runs on Azure infrastructure"
+    },
+    {
+      "id": "rel-teams-azurecdn",
+      "source": "microsoft-teams",
+      "target": "azure-cdn",
+      "relationshipType": "depends_on",
+      "description": "Teams uses Azure CDN for static content"
+    },
+    {
+      "id": "rel-salesforce-aws",
+      "source": "salesforce-crm",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Salesforce runs significant workloads on AWS (Hyperforce)"
+    },
+    {
+      "id": "rel-salesforce-gcp",
+      "source": "salesforce-crm",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Salesforce uses GCP for some Hyperforce regions"
+    },
+    {
+      "id": "rel-salesforce-cloudflare",
+      "source": "salesforce-crm",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Salesforce uses Cloudflare for edge security"
+    },
+    {
+      "id": "rel-slack-aws",
+      "source": "slack-messaging",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Slack runs primarily on AWS"
+    },
+    {
+      "id": "rel-slack-cloudflare",
+      "source": "slack-messaging",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Slack uses Cloudflare for DDoS protection"
+    },
+    {
+      "id": "rel-zoom-aws",
+      "source": "zoom-video",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Zoom runs significant infrastructure on AWS"
+    },
+    {
+      "id": "rel-zoom-oracle",
+      "source": "zoom-video",
+      "target": "oracle-cloud",
+      "relationshipType": "depends_on",
+      "description": "Zoom uses Oracle Cloud for additional capacity"
+    },
+    {
+      "id": "rel-zoom-cloudflare",
+      "source": "zoom-video",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Zoom uses Cloudflare for edge services"
+    },
+    {
+      "id": "rel-shopify-gcp",
+      "source": "shopify-ecommerce",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Shopify runs primarily on Google Cloud"
+    },
+    {
+      "id": "rel-shopify-cloudflare",
+      "source": "shopify-ecommerce",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Shopify uses Cloudflare for CDN and security"
+    },
+    {
+      "id": "rel-shopify-stripe",
+      "source": "shopify-ecommerce",
+      "target": "stripe-payments",
+      "relationshipType": "depends_on",
+      "description": "Shopify Payments powered by Stripe"
+    },
+    {
+      "id": "rel-stripe-aws",
+      "source": "stripe-payments",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Stripe runs primarily on AWS"
+    },
+    {
+      "id": "rel-twilio-aws",
+      "source": "twilio-comms",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Twilio runs on AWS infrastructure"
+    },
+    {
+      "id": "rel-datadog-aws",
+      "source": "datadog-monitoring",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Datadog runs primarily on AWS"
+    },
+    {
+      "id": "rel-datadog-gcp",
+      "source": "datadog-monitoring",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Datadog uses GCP for some regions"
+    },
+    {
+      "id": "rel-datadog-azure",
+      "source": "datadog-monitoring",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Datadog uses Azure for some regions"
+    },
+    {
+      "id": "rel-snowflake-aws",
+      "source": "snowflake-data",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Snowflake runs on AWS"
+    },
+    {
+      "id": "rel-snowflake-azure",
+      "source": "snowflake-data",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Snowflake runs on Azure"
+    },
+    {
+      "id": "rel-snowflake-gcp",
+      "source": "snowflake-data",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Snowflake runs on GCP"
+    },
+    {
+      "id": "rel-mongodb-aws",
+      "source": "mongodb-atlas",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "MongoDB Atlas available on AWS"
+    },
+    {
+      "id": "rel-mongodb-azure",
+      "source": "mongodb-atlas",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "MongoDB Atlas available on Azure"
+    },
+    {
+      "id": "rel-mongodb-gcp",
+      "source": "mongodb-atlas",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "MongoDB Atlas available on GCP"
+    },
+    {
+      "id": "rel-github-azure",
+      "source": "github-devtools",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "GitHub runs on Azure (Microsoft acquisition)"
+    },
+    {
+      "id": "rel-github-cloudflare",
+      "source": "github-devtools",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "GitHub uses Cloudflare for some edge services"
+    },
+    {
+      "id": "rel-okta-aws",
+      "source": "okta-identity",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Okta runs primarily on AWS"
+    },
+    {
+      "id": "rel-okta-cloudflare",
+      "source": "okta-identity",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Okta uses Cloudflare for edge security"
+    },
+    {
+      "id": "rel-auth0-aws",
+      "source": "auth0-identity",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Auth0 runs on AWS"
+    },
+    {
+      "id": "rel-auth0-okta",
+      "source": "auth0-identity",
+      "target": "okta-identity",
+      "relationshipType": "depends_on",
+      "description": "Auth0 is owned by Okta and shares infrastructure"
+    },
+    {
+      "id": "rel-crowdstrike-aws",
+      "source": "crowdstrike-security",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "CrowdStrike Falcon runs on AWS"
+    },
+    {
+      "id": "rel-paloalto-aws",
+      "source": "paloalto-security",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Palo Alto cloud services run on AWS"
+    },
+    {
+      "id": "rel-paloalto-gcp",
+      "source": "paloalto-security",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Palo Alto cloud services available on GCP"
+    },
+    {
+      "id": "rel-vercel-aws",
+      "source": "vercel-platform",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Vercel runs its edge network partially on AWS"
+    },
+    {
+      "id": "rel-vercel-cloudflare",
+      "source": "vercel-platform",
+      "target": "cloudflare-cdn",
+      "relationshipType": "communicates_with",
+      "description": "Vercel peers with Cloudflare at edge locations"
+    },
+    {
+      "id": "rel-netlify-aws",
+      "source": "netlify-platform",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Netlify runs on AWS"
+    },
+    {
+      "id": "rel-netlify-cloudflare",
+      "source": "netlify-platform",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Netlify uses Cloudflare for some edge services"
+    },
+    {
+      "id": "rel-docker-aws",
+      "source": "docker-containers",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Docker Hub runs on AWS"
+    },
+    {
+      "id": "rel-hashicorp-aws",
+      "source": "hashicorp-infra",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "HashiCorp Cloud Platform runs on AWS"
+    },
+    {
+      "id": "rel-hashicorp-azure",
+      "source": "hashicorp-infra",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "HashiCorp Cloud Platform available on Azure"
+    },
+    {
+      "id": "rel-hashicorp-gcp",
+      "source": "hashicorp-infra",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "HashiCorp Cloud Platform available on GCP"
+    },
+    {
+      "id": "rel-elastic-aws",
+      "source": "elastic-search",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Elastic Cloud available on AWS"
+    },
+    {
+      "id": "rel-elastic-azure",
+      "source": "elastic-search",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Elastic Cloud available on Azure"
+    },
+    {
+      "id": "rel-elastic-gcp",
+      "source": "elastic-search",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Elastic Cloud available on GCP"
+    },
+    {
+      "id": "rel-redis-aws",
+      "source": "redis-enterprise",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Redis Enterprise Cloud on AWS"
+    },
+    {
+      "id": "rel-redis-azure",
+      "source": "redis-enterprise",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Redis Enterprise Cloud on Azure"
+    },
+    {
+      "id": "rel-redis-gcp",
+      "source": "redis-enterprise",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Redis Enterprise Cloud on GCP"
+    },
+    {
+      "id": "rel-confluent-aws",
+      "source": "confluent-kafka",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Confluent Cloud on AWS"
+    },
+    {
+      "id": "rel-confluent-azure",
+      "source": "confluent-kafka",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Confluent Cloud on Azure"
+    },
+    {
+      "id": "rel-confluent-gcp",
+      "source": "confluent-kafka",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Confluent Cloud on GCP"
+    },
+    {
+      "id": "rel-apple-gcp",
+      "source": "apple-icloud",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Apple iCloud uses Google Cloud for storage"
+    },
+    {
+      "id": "rel-apple-aws",
+      "source": "apple-icloud",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Apple iCloud uses AWS for storage"
+    },
+    {
+      "id": "rel-apple-cloudflare",
+      "source": "apple-icloud",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Apple uses Cloudflare for iCloud Private Relay"
+    },
+    {
+      "id": "rel-spotify-gcp",
+      "source": "spotify-streaming",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Spotify runs primarily on Google Cloud"
+    },
+    {
+      "id": "rel-spotify-fastly",
+      "source": "spotify-streaming",
+      "target": "fastly-cdn",
+      "relationshipType": "depends_on",
+      "description": "Spotify uses Fastly for content delivery"
+    },
+    {
+      "id": "rel-disney-aws",
+      "source": "disney-plus",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Disney+ runs on AWS"
+    },
+    {
+      "id": "rel-disney-akamai",
+      "source": "disney-plus",
+      "target": "akamai-cdn",
+      "relationshipType": "depends_on",
+      "description": "Disney+ uses Akamai for content delivery"
+    },
+    {
+      "id": "rel-adobe-azure",
+      "source": "adobe-creative-cloud",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Adobe Creative Cloud runs on Azure"
+    },
+    {
+      "id": "rel-adobe-aws",
+      "source": "adobe-creative-cloud",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Adobe uses AWS for some services"
+    },
+    {
+      "id": "rel-adobe-akamai",
+      "source": "adobe-creative-cloud",
+      "target": "akamai-cdn",
+      "relationshipType": "depends_on",
+      "description": "Adobe uses Akamai for software distribution"
+    },
+    {
+      "id": "rel-atlassian-aws",
+      "source": "atlassian-jira",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Atlassian Cloud runs on AWS"
+    },
+    {
+      "id": "rel-atlassian-cloudflare",
+      "source": "atlassian-jira",
+      "target": "cloudflare-cdn",
+      "relationshipType": "depends_on",
+      "description": "Atlassian uses Cloudflare for edge services"
+    },
+    {
+      "id": "rel-workday-aws",
+      "source": "workday-hcm",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Workday expanding to AWS"
+    },
+    {
+      "id": "rel-workday-equinix",
+      "source": "workday-hcm",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "Workday operates private data centers at Equinix"
+    },
+    {
+      "id": "rel-servicenow-azure",
+      "source": "servicenow-itsm",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "ServiceNow uses Azure for some regions"
+    },
+    {
+      "id": "rel-servicenow-equinix",
+      "source": "servicenow-itsm",
+      "target": "equinix-dc",
+      "relationshipType": "depends_on",
+      "description": "ServiceNow operates infrastructure at Equinix"
+    },
+    {
+      "id": "rel-s3-aws",
+      "source": "aws-s3",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "S3 is a core AWS service"
+    },
+    {
+      "id": "rel-ec2-aws",
+      "source": "aws-ec2",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "EC2 is a core AWS service"
+    },
+    {
+      "id": "rel-lambda-aws",
+      "source": "aws-lambda",
+      "target": "aws-cloud",
+      "relationshipType": "depends_on",
+      "description": "Lambda is a core AWS service"
+    },
+    {
+      "id": "rel-blob-azure",
+      "source": "azure-blob",
+      "target": "azure-cloud",
+      "relationshipType": "depends_on",
+      "description": "Blob Storage is a core Azure service"
+    },
+    {
+      "id": "rel-gcs-gcp",
+      "source": "gcp-gcs",
+      "target": "gcp-cloud",
+      "relationshipType": "depends_on",
+      "description": "Cloud Storage is a core GCP service"
+    },
+    {
+      "id": "rel-stripe-okta",
+      "source": "stripe-payments",
+      "target": "okta-identity",
+      "relationshipType": "authenticates_via",
+      "description": "Stripe uses Okta for enterprise SSO"
+    },
+    {
+      "id": "rel-shopify-okta",
+      "source": "shopify-ecommerce",
+      "target": "okta-identity",
+      "relationshipType": "authenticates_via",
+      "description": "Shopify uses Okta for employee authentication"
+    },
+    {
+      "id": "rel-salesforce-okta",
+      "source": "salesforce-crm",
+      "target": "okta-identity",
+      "relationshipType": "authenticates_via",
+      "description": "Many Salesforce customers integrate with Okta"
+    },
+    {
+      "id": "rel-slack-okta",
+      "source": "slack-messaging",
+      "target": "okta-identity",
+      "relationshipType": "authenticates_via",
+      "description": "Slack Enterprise Grid integrates with Okta"
+    },
+    {
+      "id": "rel-zoom-okta",
+      "source": "zoom-video",
+      "target": "okta-identity",
+      "relationshipType": "authenticates_via",
+      "description": "Zoom integrates with Okta for SSO"
+    },
+    {
+      "id": "rel-datadog-twilio",
+      "source": "datadog-monitoring",
+      "target": "twilio-comms",
+      "relationshipType": "depends_on",
+      "description": "Datadog uses Twilio for alerting notifications"
+    },
+    {
+      "id": "rel-netflix-datadog",
+      "source": "netflix-streaming",
+      "target": "datadog-monitoring",
+      "relationshipType": "depends_on",
+      "description": "Netflix uses Datadog for observability"
+    },
+    {
+      "id": "rel-shopify-datadog",
+      "source": "shopify-ecommerce",
+      "target": "datadog-monitoring",
+      "relationshipType": "depends_on",
+      "description": "Shopify uses Datadog for monitoring"
+    },
+    {
+      "id": "rel-slack-datadog",
+      "source": "slack-messaging",
+      "target": "datadog-monitoring",
+      "relationshipType": "depends_on",
+      "description": "Slack uses Datadog for observability"
+    },
+    {
+      "id": "rel-github-datadog",
+      "source": "github-devtools",
+      "target": "datadog-monitoring",
+      "relationshipType": "depends_on",
+      "description": "GitHub uses Datadog for monitoring"
+    }
+  ]
+}

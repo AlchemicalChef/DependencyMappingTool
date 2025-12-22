@@ -17,6 +17,7 @@ import {
   ServiceEditorModal,
   RelationshipEditorModal,
   DeleteConfirmationModal,
+  BulkImportModal,
 } from "./components/editor";
 import { ValidationPanel } from "./components/validation";
 import { useServicesStore, useGraphStore, useNavigationStore } from "./store";
@@ -139,6 +140,7 @@ function App() {
       <ServiceEditorModal />
       <RelationshipEditorModal />
       <DeleteConfirmationModal />
+      <BulkImportModal />
 
       {/* Validation Panel */}
       <ValidationPanel />

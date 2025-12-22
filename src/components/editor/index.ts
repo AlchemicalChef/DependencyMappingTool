@@ -16,3 +16,6 @@ export { ServiceForm } from "./ServiceForm";
 export { RelationshipEditorModal } from "./RelationshipEditorModal";
 export { RelationshipForm } from "./RelationshipForm";
 export { DeleteConfirmationModal } from "./DeleteConfirmationModal";
+export { BulkImportModal } from "./BulkImportModal";
+export { FileDropZone } from "./FileDropZone";
+export { ConflictResolutionTable } from "./ConflictResolutionTable";

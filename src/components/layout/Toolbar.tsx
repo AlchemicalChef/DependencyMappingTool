@@ -18,7 +18,7 @@ import {
   Tooltip,
   Box,
 } from "@chakra-ui/react";
-import { MoonIcon, SunIcon, AddIcon, WarningIcon } from "@chakra-ui/icons";
+import { MoonIcon, SunIcon, AddIcon, WarningIcon, DownloadIcon } from "@chakra-ui/icons";
 import { SearchBar } from "../navigation/SearchBar";
 import { BreadcrumbNav } from "../navigation/BreadcrumbNav";
 import { EnvironmentSwitch } from "../navigation/EnvironmentSwitch";
@@ -53,7 +53,7 @@ export function Toolbar({ onLoadGraph }: ToolbarProps) {
   const bgColor = useColorModeValue("white", "gray.800");
   const borderColor = useColorModeValue("gray.200", "gray.700");
 
-  const { openServiceEditor, validation, setValidationPanelOpen } =
+  const { openServiceEditor, openBulkImportEditor, validation, setValidationPanelOpen } =
     useEditorStore();
 
   const errorCount = validation.issues.filter(
@@ -83,6 +83,19 @@ export function Toolbar({ onLoadGraph }: ToolbarProps) {
 
       <HStack spacing={2}>
         <SearchBar onSelectService={onLoadGraph} />
+
+        {/* Import Button */}
+        <Tooltip label="Import services and relationships from JSON">
+          <Button
+            leftIcon={<DownloadIcon />}
+            variant="outline"
+            colorScheme="blue"
+            size="sm"
+            onClick={openBulkImportEditor}
+          >
+            Import
+          </Button>
+        </Tooltip>
 
         {/* Add Service Button */}
         <Tooltip label="Add new service">

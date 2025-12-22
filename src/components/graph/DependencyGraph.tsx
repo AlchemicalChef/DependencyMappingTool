@@ -111,20 +111,25 @@ export function DependencyGraph({ onNodeClick }: DependencyGraphProps) {
     if (cyRef.current && elements.length > 0) {
       const cy = cyRef.current;
 
-      // Apply layout
+      // Calculate dynamic parameters based on node count
+      const nodeCount = cy.nodes().length;
+      const isLargeGraph = nodeCount > 20;
+
+      // Apply layout with parameters scaled for graph size
       cy.layout({
         name: "cose-bilkent",
-        animate: true,
-        animationDuration: 500,
-        nodeRepulsion: 4500,
-        idealEdgeLength: 120,
+        animate: !isLargeGraph, // Disable animation for large graphs
+        animationDuration: isLargeGraph ? 0 : 500,
+        nodeRepulsion: isLargeGraph ? 8000 : 4500,
+        idealEdgeLength: isLargeGraph ? 200 : 120,
         edgeElasticity: 0.45,
         nestingFactor: 0.1,
-        gravity: 0.25,
-        numIter: 2500,
+        gravity: isLargeGraph ? 0.1 : 0.25,
+        numIter: isLargeGraph ? 5000 : 2500,
         tile: true,
         fit: true,
         padding: 50,
+        randomize: true, // Randomize initial positions to avoid overlap
       } as cytoscape.LayoutOptions).run();
     }
   }, [elements]);

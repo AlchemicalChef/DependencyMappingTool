@@ -83,6 +83,14 @@ interface ValidationState {
 }
 
 /**
+ * State for the bulk import modal.
+ */
+interface BulkImportEditorState {
+  /** Whether the modal is currently open */
+  isOpen: boolean;
+}
+
+/**
  * Combined state interface for all editor-related functionality.
  *
  * Groups service editor, relationship editor, validation, and delete
@@ -142,6 +150,14 @@ interface EditorState {
   ) => void;
   /** Closes the delete confirmation dialog */
   closeDeleteConfirmation: () => void;
+
+  // Bulk Import
+  /** Current state of the bulk import modal */
+  bulkImportEditor: BulkImportEditorState;
+  /** Opens the bulk import modal */
+  openBulkImportEditor: () => void;
+  /** Closes the bulk import modal */
+  closeBulkImportEditor: () => void;
 }
 
 const initialServiceEditorState: ServiceEditorState = {
@@ -161,6 +177,10 @@ const initialValidationState: ValidationState = {
   issues: [],
   isValidating: false,
   lastValidated: null,
+};
+
+const initialBulkImportEditorState: BulkImportEditorState = {
+  isOpen: false,
 };
 
 export const useEditorStore = create<EditorState>((set) => ({
@@ -285,5 +305,18 @@ export const useEditorStore = create<EditorState>((set) => ({
   closeDeleteConfirmation: () =>
     set({
       deleteConfirmation: { isOpen: false, type: null, id: null, name: null },
+    }),
+
+  // Bulk Import
+  bulkImportEditor: initialBulkImportEditorState,
+
+  openBulkImportEditor: () =>
+    set({
+      bulkImportEditor: { isOpen: true },
+    }),
+
+  closeBulkImportEditor: () =>
+    set({
+      bulkImportEditor: initialBulkImportEditorState,
     }),
 }));

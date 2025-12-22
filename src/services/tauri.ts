@@ -9,7 +9,15 @@
  */
 
 import { invoke } from "@tauri-apps/api/core";
-import type { Service, GraphData, Relationship } from "@/types";
+import type {
+  Service,
+  GraphData,
+  Relationship,
+  ImportData,
+  ImportValidationResult,
+  ImportResult,
+  ConflictResolution,
+} from "@/types";
 import type { ValidationIssue } from "@/store/editorStore";
 
 // ============================================================================
@@ -442,4 +450,75 @@ export async function validateEnvironment(
   environment: string
 ): Promise<ValidationResult> {
   return invoke<ValidationResult>("validate_environment", { environment });
+}
+
+// ============================================================================
+// Import Commands
+// ============================================================================
+
+/**
+ * Validates import data without making any changes (dry run).
+ *
+ * Analyzes the import data against the current environment state to:
+ * - Detect conflicts with existing services/relationships
+ * - Validate required fields and data formats
+ * - Check that relationship references are valid
+ *
+ * @param environment - The target environment to validate against
+ * @param importData - The parsed import data to validate
+ * @returns Promise resolving to the validation results with conflicts and errors
+ * @throws Error if the backend fails to validate
+ *
+ * @example
+ * ```typescript
+ * const result = await validateImport('dev', importData);
+ * if (!result.isValid) {
+ *   console.log('Errors:', result.errors);
+ * }
+ * if (result.conflicts.length > 0) {
+ *   // Show conflict resolution UI
+ * }
+ * ```
+ */
+export async function validateImport(
+  environment: string,
+  importData: ImportData
+): Promise<ImportValidationResult> {
+  return invoke<ImportValidationResult>("validate_import", {
+    environment,
+    importData,
+  });
+}
+
+/**
+ * Performs a bulk import of services and relationships.
+ *
+ * Imports services and relationships into the specified environment,
+ * respecting the conflict resolution choices provided by the user.
+ *
+ * @param environment - The target environment to import into
+ * @param importData - The parsed import data to import
+ * @param conflictResolutions - User's choices for handling conflicts
+ * @returns Promise resolving to the import results with counts
+ * @throws Error if the backend fails during import
+ *
+ * @example
+ * ```typescript
+ * const result = await bulkImport('dev', importData, [
+ *   { itemType: 'service', itemId: 'api-gateway', action: 'overwrite' },
+ *   { itemType: 'relationship', itemId: 'rel-1', action: 'skip' },
+ * ]);
+ * console.log(`Created ${result.servicesCreated} services`);
+ * ```
+ */
+export async function bulkImport(
+  environment: string,
+  importData: ImportData,
+  conflictResolutions: ConflictResolution[]
+): Promise<ImportResult> {
+  return invoke<ImportResult>("bulk_import", {
+    environment,
+    importData,
+    conflictResolutions,
+  });
 }
